@@ -23,13 +23,13 @@
   "@type": "Person",
   "name": "Julien Alban Nguinkal",
   "honorificSuffix": "Dr.-Ing.",
-  "jobTitle": "Senior Field Bioinformatics Scientist",
+  "jobTitle": "Senior Field Bioinformatics Application Scientist",
   "worksFor": {"@type": "Organization", "name": "Thermo Fisher Scientific"},
   "alumniOf": [
     {"@type": "CollegeOrUniversity", "name": "University of Rostock"}
   ],
   "knowsLanguage": ["fr", "en", "de"],
-  "knowsAbout": ["Pathogen genomics", "Bioinformatics", "Antimicrobial resistance", "One Health", "Genome assembly", "RNA-Seq"],
+  "knowsAbout": ["Clinical NGS bioinformatics", "Pathogen genomics", "Bioinformatics", "Antimicrobial resistance", "One Health", "Genome assembly", "RNA-Seq"],
   "email": "mailto:balogog87@gmail.com",
   "url": "https://bbalog87.github.io/",
   "image": "https://bbalog87.github.io/assets/photo.jpg",
@@ -231,6 +231,14 @@ section + section { border-top: 1px solid var(--rule); }
 .edu h3 { font-size: 1.1rem; margin: 1.2rem 0 0.4rem; }
 .edu ul, .plain { margin: 0; padding-left: 1.1rem; }
 .edu li, .plain li { margin-bottom: 0.35rem; }
+.current-lede { margin: 0.8rem 0 0; font-size: 1.02rem; max-width: 52ch; }
+.delivered { border-top: 1px solid var(--rule); margin-top: 1.6rem; padding-top: 1.2rem; }
+.delivered h4 { font-family: var(--display); font-size: 1.02rem; margin: 0 0 0.5rem; }
+.delivered ol { margin: 0; padding-left: 1.3rem; columns: 2; column-gap: 2.5rem; font-size: 0.96rem; }
+.delivered li { break-inside: avoid; margin-bottom: 0.45rem; }
+@media (max-width: 800px) { .delivered ol { columns: 1; } }
+.skill-lead dt { color: var(--teal); }
+
 /* Courses */
 .table-scroll { overflow-x: auto; }
 .courses { border-collapse: collapse; width: 100%; font-size: 0.97rem; }
@@ -290,7 +298,7 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: var(--step--1); }
     <div>
       <h1>Julien Alban Nguinkal</h1>
       <p class="lede">I turn pathogen genomes into public health decisions: outbreak response, antimicrobial resistance surveillance and One Health programmes.</p>
-      <p class="role">Dr.-Ing. in bioinformatics. Senior Field Bioinformatics Scientist at Thermo Fisher Scientific, supporting clinical Ion Torrent sequencing laboratories across Europe, the Middle East and Africa. Based in Berlin, working in French, English and German.</p>
+      <p class="role">Dr.-Ing. in bioinformatics. Senior Field Bioinformatics Application Scientist at Thermo Fisher Scientific, supporting clinical Ion Torrent sequencing laboratories across Europe, the Middle East and Africa. Based in Berlin, working in French, English and German.</p>
       <div class="actions">
         <a class="btn primary" href="mailto:balogog87@gmail.com">Email me</a>
         <a class="btn ghost" href="#publications">Read the publications</a>
@@ -366,30 +374,42 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: var(--step--1); }
       <div class="current-head">
         <div>
           <div class="when-inline">Since October 2026</div>
-          <h3>Senior Field Bioinformatics Scientist</h3>
-          <div class="org">Thermo Fisher Scientific, Field Bioinformatics team, Europe, Middle East and Africa</div>
+          <h3>Senior Field Bioinformatics Application Scientist</h3>
+          <div class="org">Scientist III, Field Applications. Thermo Fisher Scientific, Field Bioinformatics, Europe, Middle East and Africa</div>
+          <p class="current-lede">Trusted technical partner for laboratories using the Clinical Sequencing Division (CSD) NGS portfolio: I resolve complex cases, verify clinical software installations, build workflows for customer needs and train users.</p>
         </div>
         <ul class="products" aria-label="Platforms I support">
-          <li>Genexus</li><li>Ion Torrent</li><li>Torrent Suite</li><li>Ion Reporter</li><li>Oncomine assays</li><li>Transcriptome Analysis Console</li>
+          <li>Genexus Integrated Sequencer</li><li>Ion GeneStudio S5</li><li>Torrent Suite</li><li>Ion Reporter</li><li>Oncomine Precision Assay</li><li>Oncomine and custom panels</li><li>Transcriptome Analysis Console</li>
         </ul>
       </div>
       <div class="current-grid">
         <div>
-          <h4>Complex cases</h4>
-          <p>Own advanced bioinformatics cases for clinical and research laboratories from triage to resolution. Reproduce analysis results from run logs and raw data, and work with R&amp;D and product teams on escalations.</p>
+          <h4>Complex and escalated cases</h4>
+          <p>Own complex, escalated and high-impact cases end to end. Lead root-cause investigations with Product, R&amp;D, Software Development and Global Support, and document confirmed defects with reproducible evidence.</p>
         </div>
         <div>
-          <h4>Software verification</h4>
-          <p>Run software verification services for Genexus in vitro diagnostic (IVD) installations in hospital laboratories, and support panel and custom assay verification for clinical accounts.</p>
+          <h4>Clinical verification</h4>
+          <p>Deliver software verification services for Genexus in vitro diagnostic (IVD) installations and support panel and custom assay verification for clinical accounts.</p>
         </div>
         <div>
-          <h4>Pipelines and automation</h4>
-          <p>Build scripts and analysis workflows for customer needs, from Ion Reporter server data management to custom panel analysis.</p>
+          <h4>Pipelines and services</h4>
+          <p>Scope and build value-added bioinformatics services: workflow setup, custom scripts and pipelines, analysis enablement and customer-ready documentation.</p>
         </div>
         <div>
-          <h4>Training</h4>
-          <p>Design and deliver customer training and workshops on NGS data analysis, RNA-Seq and statistics in R (see <a href="#teaching">Training and teaching</a>).</p>
+          <h4>Training and enablement</h4>
+          <p>Lead onsite and virtual training, write quick-start guides and workshop material, and share field insights with regional and global bioinformatics teams.</p>
         </div>
+      </div>
+      <div class="delivered">
+        <h4>Delivered since October 2026</h4>
+        <ol>
+          <li>Led a multi-site variant calling investigation for clinical laboratories with R&amp;D, from raw data and run logs to fixes validated on two Ion Reporter versions.</li>
+          <li>Started my first Genexus IVD software verification service for a university hospital laboratory.</li>
+          <li>Took over custom-panel bioinformatics support for a clinical account.</li>
+          <li>Wrote a data archiving script that moves Ion Reporter server data to a hospital's network storage.</li>
+          <li>Taught a three-day RNA-Seq and biostatistics course at Universitätsspital Zürich (see <a href="#teaching">Training and teaching</a>).</li>
+          <li>Built an onboarding knowledge assistant for the Field Bioinformatics team.</li>
+        </ol>
       </div>
     </article>
 
@@ -541,6 +561,7 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: var(--step--1); }
   <div class="wrap">
     <h2>Skills</h2>
     <dl class="skills">
+      <div class="skill-lead"><dt>Clinical NGS bioinformatics</dt><dd>Ion Torrent and Genexus workflows, Torrent Suite and Ion Reporter analysis, Oncomine and custom targeted panels for oncology, variant calling troubleshooting and root-cause analysis, software and assay verification for IVD use, case ownership and escalation management</dd></div>
       <div><dt>Sequencing platforms</dt><dd>Ion Torrent and Genexus, Illumina, Oxford Nanopore, PacBio HiFi, Hi-C; amplicon panels such as ARTIC, VSP2 and Oncomine</dd></div>
       <div><dt>Pathogen genomics and AMR</dt><dd>Assembly and annotation (SPAdes, Flye, Unicycler, Prokka, PGAP), variant calling (BWA, iVar, LoFreq, GATK), AMR profiling (AMRFinderPlus, CARD, ResFinder, abriTAMR), typing (MLST, cgMLST, Kleborate, TB-Profiler)</dd></div>
       <div><dt>Phylogenomics and epidemiology</dt><dd>Nextstrain, Nextclade, IQ-TREE, RAxML, Microreact, PopPUNK, pangolin</dd></div>
