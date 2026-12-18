@@ -12,7 +12,7 @@ To preview locally: `python3 -m http.server` in this folder, then open <http://l
 
 ## Editing the site
 
-Everything visible is in `index.html`. Each part of the page is a `<section>` with an id: `about`, `research`, `experience`, `publications`, `software`, `teaching`, `skills`, `contact` (search the file for `id="experience"` and so on).
+Everything visible is in `index.html`. Each part of the page is a `<section>` with an id: `work`, `experience`, `software`, `publications`, `teaching`, `skills`, `community`, `contact` (search the file for `id="experience"` and so on).
 
 **On the GitHub website (phone or computer):** open `index.html` in this repository, tap the pencil icon (Edit), change the text, then **Commit changes**. On a computer, pressing `.` on the repository page opens a full editor in the browser (github.dev). The live site updates about a minute after the commit.
 
