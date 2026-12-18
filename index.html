@@ -239,6 +239,13 @@ section + section { border-top: 1px solid var(--rule); }
 @media (max-width: 800px) { .delivered ol { columns: 1; } }
 .skill-lead dt { color: var(--teal); }
 
+.tags { list-style: none; margin: 0.35rem 0 0.6rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.tags li { font-family: var(--display); font-size: 0.82rem; background: var(--teal-soft); color: var(--ink); border-radius: 4px; padding: 0.18rem 0.55rem; margin: 0; border: 0; display: inline-block; }
+.timeline ul.tags { padding-left: 0; margin: 0.35rem 0 0.6rem; }
+.timeline ul.tags li { display: inline-block; padding: 0.18rem 0.55rem; margin: 0; }
+.outputs { margin: 0.5rem 0 0; font-size: 0.92rem; color: var(--muted); max-width: none; }
+.outputs span { font-family: var(--display); font-weight: 600; color: var(--ink); margin-right: 0.2rem; }
+
 /* Courses */
 .table-scroll { overflow-x: auto; }
 .courses { border-collapse: collapse; width: 100%; font-size: 0.97rem; }
@@ -408,11 +415,13 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: var(--step--1); }
         <div>
           <h3>Senior Bioinformatician, EAC Regional One Health Surveillance</h3>
           <div class="org">Bernhard Nocht Institute for Tropical Medicine (BNITM), Hamburg</div>
+          <ul class="tags" aria-label="Topics and tools"><li>One Health surveillance</li><li>AMR surveillance</li><li>WHO GLASS</li><li>LIMS and metadata standards</li><li>IDSR and DHIS2</li><li>R Shiny and Quarto dashboards</li><li>Illumina</li><li>Oxford Nanopore</li><li>Mobile laboratories</li></ul>
           <ul>
             <li>Led the data and bioinformatics pillar of the programme in six partner states: Burundi, Kenya, Rwanda, South Sudan, Tanzania and Uganda.</li>
             <li>Set metadata standards and sample tracking in partner laboratory information systems, and linked results to IDSR and DHIS2 reporting.</li>
             <li>Specified and commissioned more than EUR 100,000 of sequencing and computing equipment for reference and mobile laboratories.</li>
           </ul>
+          <p class="outputs"><span>Papers and code:</span> <a href="https://doi.org/10.3389/fpubh.2025.1636817">Front Public Health 2025</a>, <a href="https://doi.org/10.1186/s42522-025-00180-6">One Health Outlook 2025</a>, <a href="https://doi.org/10.1186/s13756-025-01662-y">Antimicrob Resist Infect Control 2025</a></p>
         </div>
       </li>
       <li>
@@ -420,10 +429,12 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: var(--step--1); }
         <div>
           <h3>Bioinformatics and Workforce Development Consultant</h3>
           <div class="org">Africa CDC, Pathogen Genomics Initiative</div>
+          <ul class="tags" aria-label="Topics and tools"><li>Pathogen Genomics Initiative</li><li>Curriculum design</li><li>Linux and Bash</li><li>Mpox genomic surveillance</li><li>QMS for bioinformatics</li><li>Pre and post assessment</li><li>34 African Union states</li></ul>
           <ul>
             <li>Trained more than 80 public health scientists from 34 African Union member states; designed the pre- and post-training assessments.</li>
             <li>Assessed training needs and capacity gaps at national public health institutes in more than 10 countries.</li>
           </ul>
+          <p class="outputs"><span>Training material:</span> <a href="https://github.com/bbalog87/acdc_mpox_training">Mpox Nextstrain training workflow</a>, <a href="https://github.com/bbalog87/QC_pipeline">QC pipeline in Bash</a></p>
         </div>
       </li>
       <li>
@@ -431,11 +442,13 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: var(--step--1); }
         <div>
           <h3>Computational Scientist, infectious disease epidemiology</h3>
           <div class="org">BNITM, Hamburg</div>
+          <ul class="tags" aria-label="Topics and tools"><li>Outbreak genomics</li><li>Mpox</li><li>Marburg virus</li><li>Ebola virus</li><li><i>Vibrio cholerae</i></li><li><i>Campylobacter</i></li><li>ESBL Enterobacteriaceae</li><li><i>Cryptosporidium</i></li><li>Nextstrain</li><li>Wastewater metagenomics</li><li>AMR profiling</li></ul>
           <ul>
             <li>Field deployments: Marburg virus disease in Tanzania (2023, 2025) and Mpox in Burundi (2024).</li>
             <li>Analysis workflows for <i>Vibrio cholerae</i>, <i>Campylobacter</i>, ESBL-producing Enterobacteriaceae, <i>Cryptosporidium</i>, Mpox, Marburg and Ebola viruses.</li>
             <li>Deployed NGS platforms in mobile and reference laboratories; wrote SOPs and regional surveillance reports.</li>
           </ul>
+          <p class="outputs"><span>Papers and code:</span> <a href="https://doi.org/10.1136/bmjph-2025-003878">BMJ Public Health 2026</a>, <a href="https://doi.org/10.3201/eid3201.251314">Emerg Infect Dis 2026</a>, <a href="https://doi.org/10.2807/1560-7917.ES.2024.29.35.2400541">Eurosurveillance 2024</a>, <a href="https://doi.org/10.1186/s12889-024-18990-0">BMC Public Health 2024</a>, <a href="https://doi.org/10.1371/journal.pgph.0004044">PLOS Glob Public Health 2024</a>, <a href="https://doi.org/10.3390/pathogens14030287">Pathogens 2025</a>, <a href="https://github.com/bbalog87/taxon_aware_amr">taxon_aware_amr</a>, <a href="https://github.com/bbalog87/fluoroquinolone-AMR-campylobacter">Campylobacter gyrA study</a></p>
         </div>
       </li>
       <li>
@@ -443,10 +456,12 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: var(--step--1); }
         <div>
           <h3>Bioinformatics Research Assistant, then Postdoctoral Researcher</h3>
           <div class="org">Research Institute for Farm Animal Biology (FBN), Dummerstorf</div>
+          <ul class="tags" aria-label="Topics and tools"><li>Genome assembly</li><li>PacBio HiFi</li><li>Oxford Nanopore</li><li>Hi-C scaffolding</li><li>Linkage maps</li><li>GWAS</li><li>RNA-Seq</li><li>miRNA-Seq</li><li>Microbiome</li><li>Aquaculture genomics</li></ul>
           <ul>
             <li>Genome assembly and annotation pipelines for aquaculture species: pikeperch and African catfish.</li>
             <li>SNP, structural variant and STR genotyping, GWAS, biomarker discovery and microbiome analysis.</li>
           </ul>
+          <p class="outputs"><span>Papers and code:</span> <a href="https://doi.org/10.3390/genes10090708">Genes 2019</a>, <a href="https://doi.org/10.1038/s41598-020-79358-z">Sci Rep 2020</a>, <a href="https://doi.org/10.3390/cells10092289">Cells 2021</a>, <a href="https://doi.org/10.1038/s41597-024-03906-9">Sci Data 2024</a>, <a href="https://doi.org/10.1111/1758-2229.70062">Environ Microbiol Rep 2024</a>, <a href="https://github.com/bbalog87/catfish-genome">catfish-genome</a></p>
         </div>
       </li>
       <li>
@@ -454,6 +469,7 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: var(--step--1); }
         <div>
           <h3>Technical Assistant, bioinformatics</h3>
           <div class="org">Leibniz-HKI, Systems Biology and Bioinformatics, Jena</div>
+          <ul class="tags" aria-label="Topics and tools"><li>RNA-Seq</li><li>Machine learning</li><li>Fungal infection biology</li><li><i>Candida</i></li><li>HPC administration</li></ul>
           <ul><li>RNA-Seq and machine learning pipelines for <i>Candida</i> biomarker prediction; HPC administration.</li></ul>
         </div>
       </li>
@@ -462,6 +478,7 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: var(--step--1); }
         <div>
           <h3>Intern, genomics data analysis</h3>
           <div class="org">Boehringer Ingelheim, Biberach</div>
+          <ul class="tags" aria-label="Topics and tools"><li>RNA-Seq</li><li>CHO cells</li><li>NGS database</li><li>Spotfire</li><li>R</li></ul>
           <ul><li>RNA-Seq pipeline for CHO cell gene expression; NGS database with Spotfire and R.</li></ul>
         </div>
       </li>
